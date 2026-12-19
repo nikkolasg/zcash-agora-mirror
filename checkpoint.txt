@@ -1,10 +1,10 @@
 zcash-agora
 40
 Cf1QFxgTA8yYAnt4BePRRM86hRr698iiqL2dT134QCI=
-index 6514
-time 1797702423
+index 6515
+time 1797703023
 registry 1 0 0x128e74cf6f8b2a56a6eeadb0426b35b3ad48f77e73e0b6103f40d89f48a2d221
 registry 2 2 0x261233f7dd15e21866dff976b2bf62728e2dd9b8f01e162c3e59f38589069d3e
-mirror a1d1735f4ef99d8e54b92e4c61a82cc2bdac07e1:6513
+mirror 6a1f573e8a3eb9d9e5a3bd73cd1285c1f41a716d:6514
 
-— zcash-agora PQX8i3upLZxUUT9WOJBwJvRm5MtmNhZ7ZLr3silwsuKBwGS7PwrVPavhCuP2lCZtf2HQ7/V+s06N+bHErbRc5wotXws=
+— zcash-agora PQX8izq1n4pwxXimI+aOtsQwVkptVWD5p4cBI9iJPbbsEVakemCuiDfp7JbWSu/TU4yT9ueZpUUI5in0nb/zRlgrPQA=
